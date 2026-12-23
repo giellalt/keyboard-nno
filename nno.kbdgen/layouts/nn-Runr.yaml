@@ -7,6 +7,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-nno?channel=nightly&platform=mobile
     spellerPath: nn-Runr.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-nno
+    proofingTag: nn-Runr
   primary:
     layers:
       default: |
@@ -31,6 +34,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-nno?channel=nightly&platform=mobile
     spellerPath: nn-Runr.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-nno
+    proofingTag: nn-Runr
   primary:
     layers:
       default: |
